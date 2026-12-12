@@ -22,7 +22,7 @@
 
 /*
  * Wired split over the TRRS cable (XIAO RP2040, full duplex, 38400 baud).
- * The right (peripheral) half uses the hardware UART: TX on D6/GP0, RX on D7/GP1.
+ * The right (central, USB) half uses the hardware UART: TX on D6/GP0, RX on D7/GP1.
  */
 &xiao_serial {
     status = "okay";
