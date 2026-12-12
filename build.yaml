@@ -1,7 +1,7 @@
 include:
-  - board: seeeduino_xiao_ble
+  - board: seeeduino_xiao_rp2040
     shield: totem_left
-  - board: seeeduino_xiao_ble
+  - board: seeeduino_xiao_rp2040
     shield: totem_right
-  - board: seeeduino_xiao_ble
+  - board: seeeduino_xiao_rp2040
     shield: settings_reset

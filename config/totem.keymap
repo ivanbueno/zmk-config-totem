@@ -183,7 +183,7 @@
             //                                     ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛   ┗━━━━━━━━━━━┻━━━━━━━━━━━┻━━━━━━━━━━━┛
 
             bindings = <
-        &sys_reset   &bt BT_CLR  &trans  &trans  &kp C_VOLUME_UP      &msc SCRL_DOWN   &mkp LCLK       &mmv MOVE_UP    &mkp RCLK        &none
+        &sys_reset   &bt BT_CLR  &trans  &trans  &kp C_VOLUME_UP      &msc SCRL_DOWN   &mkp LCLK       &mmv MOVE_UP    &mkp RCLK        &bootloader
         &bootloader  &bt BT_NXT  &trans  &trans  &kp C_VOLUME_DOWN    &msc SCRL_UP     &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &kp LC(LEFT)
 &trans  &trans       &bt BT_PRV  &trans  &trans  &kp K_MUTE           &msc SCRL_RIGHT  &msc SCRL_LEFT  &mkp MCLK       &none            &none         &kp LC(RIGHT)
                                  &trans  &none   &none                &none            &none           &none
