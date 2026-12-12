@@ -1,7 +1,12 @@
+# Board names follow ZMK's Zephyr 4.1 / hardware model v2 naming:
+# the XIAO nRF52840 (formerly "seeeduino_xiao_ble") is now "xiao_ble//zmk".
 include:
-  - board: seeeduino_xiao_ble
+  - board: xiao_ble//zmk
     shield: totem_left
-  - board: seeeduino_xiao_ble
+    artifact-name: totem_left
+  - board: xiao_ble//zmk
     shield: totem_right
-  - board: seeeduino_xiao_ble
+    artifact-name: totem_right
+  - board: xiao_ble//zmk
     shield: settings_reset
+    artifact-name: settings_reset
