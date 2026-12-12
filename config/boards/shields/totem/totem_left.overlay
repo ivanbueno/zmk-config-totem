@@ -19,8 +19,8 @@
 /*
  * Wired split over the TRRS cable (XIAO RP2040, full duplex, 38400 baud).
  * The cable wires D6 to D6 and D7 to D7, so the halves use swapped pins,
- * like the stock QMK firmware (SERIAL_USART_PIN_SWAP on one half).
- * The left (peripheral) half sends on D7/GP1 and receives on D6/GP0. The RP2040
+ * like the stock QMK firmware (SERIAL_USART_PIN_SWAP on the master half).
+ * The left (central) half sends on D7/GP1 and receives on D6/GP0. The RP2040
  * hardware UART can't use those pins that way round, so this half uses a
  * PIO UART.
  */
